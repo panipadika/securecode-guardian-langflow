@@ -29,7 +29,7 @@ Mahasiswa IT dan developer pemula sering menulis kode fungsional tanpa menyadari
 
 ---
 
-## 🏗️ Arsitektur Multi-Agent (Hybrid Multi-Provider)
+## Arsitektur Multi-Agent (Hybrid Multi-Provider)
 
 ```text
  [ URL ] ───────(Tools)──┐
